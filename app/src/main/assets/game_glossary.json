@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "sourceLanguage": "en",
+  "targetLanguage": "id",
+  "protectedTerms": [
+    "HP",
+    "MP",
+    "ATK",
+    "DEF",
+    "SPD",
+    "Crit DMG",
+    "Crit Rate",
+    "Fire DMG",
+    "True DMG",
+    "AoE",
+    "DoT",
+    "DPS",
+    "Cooldown",
+    "Mana",
+    "Gold"
+  ],
+  "entries": [
+    {
+      "en": "Hold your ground",
+      "id": "Pertahankan posisimu",
+      "category": "Idiom & Dialog"
+    },
+    {
+      "en": "telegraphing",
+      "id": "bersiap melancarkan",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "heavy cleave",
+      "id": "tebasan berat",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "stamina is depleted",
+      "id": "staminamu habis",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "turn the tide",
+      "id": "membalikkan keadaan",
+      "category": "Idiom & Dialog"
+    },
+    {
+      "en": "at all costs",
+      "id": "bagaimanapun caranya",
+      "category": "Idiom & Dialog"
+    },
+    {
+      "en": "out of mana",
+      "id": "kehabisan mana",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "Crit DMG",
+      "id": "Crit DMG",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "draw aggro",
+      "id": "menarik perhatian musuh",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "on cooldown",
+      "id": "sedang cooldown",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "drop rate",
+      "id": "peluang jatuh item",
+      "category": "UI & Sistem"
+    },
+    {
+      "en": "parry window",
+      "id": "jeda tangkis",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "met a terrible fate",
+      "id": "mengalami nasib tragis",
+      "category": "Idiom & Dialog"
+    },
+    {
+      "en": "glass cannon",
+      "id": "serangan tinggi tapi rapuh",
+      "category": "Combat & Skill"
+    },
+    {
+      "en": "ward off",
+      "id": "menangkal",
+      "category": "Idiom & Dialog"
+    },
+    {
+      "en": "hull breach",
+      "id": "kebocoran lambung kapal",
+      "category": "UI & Sistem"
+    },
+    {
+      "en": "warp drive",
+      "id": "mesin warp",
+      "category": "UI & Sistem"
+    },
+    {
+      "en": "for good",
+      "id": "untuk selamanya",
+      "category": "Idiom & Dialog"
+    }
+  ]
+}
